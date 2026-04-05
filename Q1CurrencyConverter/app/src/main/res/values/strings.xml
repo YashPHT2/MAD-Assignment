@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q1 Currency Converter</string>
+    <string name="currency_converter_title">Currency Converter</string>
+    <string name="currency_converter_subtitle">Convert INR, USD, JPY, and EUR with a clean offline calculator.</string>
+    <string name="hint_amount">Amount</string>
+    <string name="label_from_currency">From</string>
+    <string name="label_to_currency">To</string>
+    <string name="action_convert">Convert</string>
+    <string name="action_swap">Swap</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_back">Back</string>
+    <string name="result_label">Converted amount</string>
+    <string name="default_result_value">0.00 USD</string>
+    <string name="default_rate_message">Choose currencies and enter an amount to see the exchange rate.</string>
+    <string name="result_value_format">%1$s %2$s</string>
+    <string name="exchange_rate_format">1 %1$s = %2$s %3$s</string>
+    <string name="error_empty_amount">Enter an amount first.</string>
+    <string name="error_invalid_amount">Enter a valid numeric amount.</string>
+    <string name="error_negative_amount">Amount cannot be negative.</string>
+    <string name="theme_section_title">Theme settings</string>
+    <string name="theme_summary_light">Current theme: Light mode</string>
+    <string name="theme_summary_dark">Current theme: Dark mode</string>
+    <string name="settings_title">App Settings</string>
+    <string name="settings_subtitle">Switch between Light and Dark mode for the converter.</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="settings_dark_mode_toggle">Enable Dark Mode</string>
+    <string name="settings_light_mode_enabled">The app is using Light mode.</string>
+    <string name="settings_dark_mode_enabled">The app is using Dark mode.</string>
+</resources>
