@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q2 Media Player</string>
+    <string name="player_title">Audio and Video Player</string>
+    <string name="player_subtitle">Open an audio file from local storage or stream a video directly from a URL.</string>
+    <string name="audio_section_title">Audio From Disk</string>
+    <string name="audio_section_description">Use the file picker to choose an audio file from the device.</string>
+    <string name="video_section_title">Video From URL</string>
+    <string name="video_section_description">Use a direct video stream URL such as an MP4 or M3U8 file, not a web page like YouTube.</string>
+    <string name="hint_video_url">https://example.com/video.mp4</string>
+    <string name="playback_controls_title">Playback Controls</string>
+    <string name="action_open_file">Open File</string>
+    <string name="action_open_url">Open URL</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_restart">Restart</string>
+    <string name="label_selected_audio">Selected audio</string>
+    <string name="status_idle">Ready. Choose an audio file or enter a video URL.</string>
+    <string name="status_audio_ready">Audio ready: %1$s</string>
+    <string name="status_audio_playing">Playing audio.</string>
+    <string name="status_audio_paused">Audio paused.</string>
+    <string name="status_audio_stopped">Audio stopped and rewound.</string>
+    <string name="status_audio_restarted">Audio restarted from the beginning.</string>
+    <string name="status_audio_completed">Audio playback completed.</string>
+    <string name="status_video_loading">Loading video stream...</string>
+    <string name="status_video_ready">Video ready. Press Play to start streaming.</string>
+    <string name="status_video_playing">Playing video stream.</string>
+    <string name="status_video_paused">Video paused.</string>
+    <string name="status_video_stopped">Video stopped and reset.</string>
+    <string name="status_video_restarted">Video restarted from the beginning.</string>
+    <string name="status_video_completed">Video playback completed.</string>
+    <string name="status_nothing_to_pause">Nothing is playing right now.</string>
+    <string name="status_nothing_to_stop">Nothing is loaded to stop.</string>
+    <string name="status_nothing_to_restart">Nothing is loaded to restart.</string>
+    <string name="error_enter_video_url">Enter a video URL first.</string>
+    <string name="error_nothing_selected">Open an audio file or a video URL first.</string>
+    <string name="error_opening_audio">Unable to open the selected audio file.</string>
+    <string name="error_audio_playback">Audio playback failed.</string>
+    <string name="error_video_playback">Video playback failed.</string>
+    <string name="error_video_url_hint">Use a direct video file URL such as an MP4 or M3U8 stream.</string>
+</resources>
