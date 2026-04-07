@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q4 Photo Gallery</string>
+    <string name="gallery_title">Camera Folder Gallery</string>
+    <string name="gallery_subtitle">Capture photos into a chosen folder and browse them in a grid gallery.</string>
+    <string name="action_choose_folder">Choose Folder</string>
+    <string name="action_take_photo">Take Photo</string>
+    <string name="action_back">Back</string>
+    <string name="action_delete">Delete Image</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="no_folder_selected">No folder selected yet.</string>
+    <string name="selected_folder_format">Selected folder: %1$s</string>
+    <string name="empty_gallery_message">No images found in the selected folder. Take a photo or choose another folder.</string>
+    <string name="unknown_image_name">Unnamed image</string>
+    <string name="details_title">Image Details</string>
+    <string name="details_name_label">Name</string>
+    <string name="details_path_label">Path</string>
+    <string name="details_size_label">Size</string>
+    <string name="details_date_label">Date Taken</string>
+    <string name="image_preview_content_description">Image preview</string>
+    <string name="delete_dialog_title">Delete this image?</string>
+    <string name="delete_dialog_message">This action permanently removes the selected image from the chosen folder.</string>
+    <string name="message_photo_saved">Photo saved to the selected folder.</string>
+    <string name="message_capture_cancelled">Photo capture cancelled.</string>
+    <string name="message_image_deleted">Image deleted successfully.</string>
+    <string name="error_select_folder_first">Choose a folder before taking a photo.</string>
+    <string name="error_camera_permission_denied">Camera permission is required to take photos.</string>
+    <string name="error_camera_unavailable">No camera app is available on this device.</string>
+    <string name="error_creating_file">Unable to create a new image file in the selected folder.</string>
+    <string name="error_opening_folder">The selected folder could not be opened.</string>
+    <string name="error_folder_permission">Storage permission for the selected folder was not granted.</string>
+    <string name="error_delete_failed">Unable to delete this image.</string>
+</resources>
