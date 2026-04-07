@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q3 Sensor Reader</string>
+    <string name="sensor_reader_title">Sensor Reader Dashboard</string>
+    <string name="sensor_reader_subtitle">Live readings for the accelerometer, light sensor, and proximity sensor.</string>
+    <string name="accelerometer_title">Accelerometer</string>
+    <string name="light_sensor_title">Light Sensor</string>
+    <string name="proximity_sensor_title">Proximity Sensor</string>
+    <string name="sensor_status_waiting">Waiting for sensor updates...</string>
+    <string name="sensor_status_live">Live values are updating.</string>
+    <string name="sensor_unavailable">Sensor not available on this device.</string>
+    <string name="default_axis_x">X: 0.00 m/s2</string>
+    <string name="default_axis_y">Y: 0.00 m/s2</string>
+    <string name="default_axis_z">Z: 0.00 m/s2</string>
+    <string name="default_light">Light: 0.00 lx</string>
+    <string name="default_proximity">Distance: 0.00 cm</string>
+    <string name="sensor_value_axis">%1$s: %2$s m/s2</string>
+    <string name="sensor_value_light">Light: %1$s lx</string>
+    <string name="sensor_value_proximity">Distance: %1$s cm</string>
+</resources>
